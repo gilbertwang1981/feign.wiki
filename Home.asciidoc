@@ -4,6 +4,7 @@
 之前怎么使用feign调用服务，唯一不同的是@FeignClient注解的url属性，需要用服务名调用接口，比如：
 
 * 例子
+
 @FeignClient(name = "message-center-statis-service" , url = "http://服务名")
 
 public interface FeignTestService {
