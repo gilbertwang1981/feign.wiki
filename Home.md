@@ -3,7 +3,7 @@
 @FeignClient(name = "message-center-statis-service" , url = "http://message-center-statis-service（服务名）/service/monitor")
 public interface FeignTestService {
 	@RequestMapping(value = "/get_ips_by_service")
-    public String testGet(@RequestParam("service") String service);
+        public String testGet(@RequestParam("service") String service);
 }
 
 也可以替换回apache的feign-httpclient，以及google的feign-okhttpclient；使用了独立的maven子模块开发，版本升级影响最小化；
