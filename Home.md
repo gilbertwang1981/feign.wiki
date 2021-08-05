@@ -2,7 +2,8 @@
 
 @FeignClient(name = "message-center-statis-service" , url = "http://message-center-statis-service（服务名）/service/monitor")
 public interface FeignTestService {
-	@RequestMapping(value = "/get_ips_by_service")
+	
+        @RequestMapping(value = "/get_ips_by_service")
         public String testGet(@RequestParam("service") String service);
 }
 
